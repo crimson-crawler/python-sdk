@@ -24743,6 +24743,7 @@
           "advisory_id": {
             "anyOf": [
               {
+                "maxLength": 128,
                 "type": "string"
               },
               {
@@ -24755,6 +24756,7 @@
           "cpe": {
             "anyOf": [
               {
+                "maxLength": 250,
                 "type": "string"
               },
               {
@@ -24767,6 +24769,7 @@
           "cve_id": {
             "anyOf": [
               {
+                "maxLength": 50,
                 "type": "string"
               },
               {
@@ -24795,6 +24798,7 @@
           "product": {
             "anyOf": [
               {
+                "maxLength": 200,
                 "type": "string"
               },
               {
@@ -24807,6 +24811,7 @@
           "publisher": {
             "anyOf": [
               {
+                "maxLength": 200,
                 "type": "string"
               },
               {
@@ -24819,6 +24824,7 @@
           "sector": {
             "anyOf": [
               {
+                "maxLength": 100,
                 "type": "string"
               },
               {
@@ -24841,6 +24847,7 @@
           "tlp": {
             "anyOf": [
               {
+                "maxLength": 32,
                 "type": "string"
               },
               {

@@ -1,6 +1,6 @@
 [project]
 name = "crimson-crawler-client"
-version = "5.0.0"
+version = "5.0.1"
 description = "Typed Python client for the Crimson Crawler API"
 dynamic = ["readme"]  # supplied by hatch_build.py:PackagedReadmeUrls
 requires-python = ">=3.11"
